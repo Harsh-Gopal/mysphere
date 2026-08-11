@@ -1,0 +1,31 @@
+{
+  "tracks": [
+    {
+      "id": "track1",
+      "filename": "Janiye.mp3",
+      "title": "Janiye",
+      "artist": "Sample Artist",
+      "album": "Sample Album",
+      "duration": 225000,
+      "artwork": null
+    },
+    {
+      "id": "track2", 
+      "filename": "Naina.mp3",
+      "title": "Naina",
+      "artist": "Another Artist",
+      "album": "Another Album", 
+      "duration": 252000,
+      "artwork": null
+    },
+    {
+      "id": "track3",
+      "filename": "SIRRA.mp3", 
+      "title": "SIRRA",
+      "artist": "Third Artist",
+      "album": "Third Album",
+      "duration": 178000,
+      "artwork": null
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+name: media_control
+description: Platform-specific media control implementations
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Local packages
+  core:
+    path: ../core
+  
+  # State management
+  flutter_riverpod: ^2.4.9
+  
+  # Audio playback
+  just_audio: ^0.9.36
+  
+  # HTTP for loading assets
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^5.1.0
+  mockito: ^5.4.2
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true

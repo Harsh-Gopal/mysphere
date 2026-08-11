@@ -1,0 +1,69 @@
+name: mysphere
+repository: https://github.com/Harsh-Gopal/mysphere
+
+packages:
+  - apps/**
+  - packages/**
+
+command:
+  bootstrap:
+    runPubGetInParallel: false
+    usePubspecOverrides: true
+
+scripts:
+  analyze:
+    run: melos exec dart analyze .
+    description: Run analysis for all packages.
+
+  format:
+    run: melos exec dart format . --fix
+    description: Run dart format for all packages.
+
+  format-check:
+    run: melos exec dart format . --set-exit-if-changed
+    description: Run dart format checks for all packages.
+
+  test:
+    run: melos exec --fail-fast -- "flutter test"
+    description: Run all Flutter tests for package in this workspace.
+    select-package:
+      flutter: true
+
+  test:unit:
+    run: melos exec --fail-fast -- "flutter test test/unit"
+    description: Run unit tests for all packages.
+    select-package:
+      flutter: true
+
+  clean:
+    run: melos exec flutter clean
+    description: Clean all packages.
+    select-package:
+      flutter: true
+
+  get:
+    run: melos exec flutter pub get
+    description: Run pub get for all packages.
+    select-package:
+      flutter: true
+
+  build:android:
+    run: melos exec --fail-fast -- "flutter build apk"
+    description: Build Android APK for all apps.
+    select-package:
+      scope: "apps/*"
+      flutter: true
+
+  build:macos:
+    run: melos exec --fail-fast -- "flutter build macos"
+    description: Build macOS app for all apps.
+    select-package:
+      scope: "apps/*"
+      flutter: true
+
+  build:windows:
+    run: melos exec --fail-fast -- "flutter build windows"
+    description: Build Windows app for all apps.
+    select-package:
+      scope: "apps/*"
+      flutter: true

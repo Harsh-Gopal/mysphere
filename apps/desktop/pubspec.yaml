@@ -1,0 +1,40 @@
+name: desktop
+description: Cross-device sync desktop app (macOS/Windows)
+version: 1.0.0+1
+publish_to: none
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Local packages
+  core:
+    path: ../../packages/core
+  clipboard_sync:
+    path: ../../packages/clipboard_sync
+  media_control:
+    path: ../../packages/media_control
+  
+  # State management
+  flutter_riverpod: ^2.4.9
+  
+  # Audio playback
+  just_audio: ^0.9.36
+  
+  # UI
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  very_good_analysis: ^5.1.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/sample_music/
